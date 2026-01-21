@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Minimalist Light Theme */
+    --background: #ffffff;
+    --surface: #fafafa;
+    --border: #e5e5e5;
+    --text-primary: #000000;
+    --text-secondary: #737373;
+    --text-muted: #a3a3a3;
+    --success: #16a34a;
+    --danger: #dc2626;
+  }
+
+  .dark {
+    /* Minimalist Dark Theme */
+    --background: #0a0a0a;
+    --surface: #141414;
+    --border: #262626;
+    --text-primary: #ffffff;
+    --text-secondary: #a3a3a3;
+    --text-muted: #737373;
+    --success: #16a34a;
+    --danger: #dc2626;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    background-color: var(--background);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-feature-settings: "rlig" 1, "calt" 1;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer utilities {
+  /* Minimalist utilities */
+}
